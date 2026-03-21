@@ -1,3 +1,4 @@
+```Mermaid
 Table Task [headercolor: #175e7a] {
 	TaskId integer [ pk, increment, not null, unique ]
 	StoryId integer
